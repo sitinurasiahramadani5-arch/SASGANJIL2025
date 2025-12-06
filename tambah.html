@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tambah biodata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<div class="container">
+    <h1>Form Tambah Biodata</h1>
+    
+    <form id="formTambahBiodata">
+
+    <label>Nama Siswa</label>
+    <input type="text" id="nama">
+
+    <label>Jenis Kelamin</label>
+    <select id="jk">
+        <option value="Laki-Laki">Laki-Laki</option>
+        <option value="Perempuan">Perempuan</option>
+    </select>
+
+    <label>Tanggal Lahir</label>
+    <input type="date" id="tgl">
+
+    <label>Agama</label>
+    <select id="agama">
+        <option value="Islam">Islam</option>
+        <option value="Kristen">Kristen</option>
+        <option value="Hindu">Hindu</option>
+        <option value="Budha">Budha</option>
+    </select>
+
+    <label>Hobi</label>
+    <input type="text" id="hobi">
+
+    <label>Cita-cita</label>
+    <input type="text" id="cita">
+
+    <label>Alamat</label>
+    <input type="text" id="alamat">
+
+    <label>Nomor Telepon</label>
+    <input type="number" id="telp">
+
+    <button id="submit" id="simpan">Simpan</button>
+    
+    </form>
+   
+ <a href="daftar.html" class="button">daftar.html</a>
+  </div>
+  <script type="module">
+    import { TambahBiodataSiswa } from './main.js'
+    
+    // mengirimkan data siswa dari form
+    const formTambah = document.getElementById('formTambahBiodata')
+    
+    // event ketika form disubmit (dikirim)
+    formTambah.addEventListener ('submit',function (e) {
+       // mencegah reload halaman
+       e.preventDefault()
+       
+       // eksekusi fungsi tambah data biodata
+       TambahBiodataSiswa()
+    })
+    
+  </script>
+</body>
+</html>
